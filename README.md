@@ -4,7 +4,7 @@
 
 НИЯУ МИФИ · магистратура · проектная практика
 
-[Блокнот Python](EcoCity_AI.ipynb) · [Данные](DATA.md) · [Метрики и ограничения](VALIDATION.md) · [Статический отчёт](book/00_intro.md) · [Инструкция для GitHub Pages](GITHUB_SETUP.md)
+[Открыть опубликованный отчёт](https://al-laran.github.io/EcoCity-AI/) · [Репозиторий GitHub](https://github.com/Al-Laran/EcoCity-AI) · [Блокнот Python](EcoCity_AI.ipynb) · [Данные](DATA.md) · [Метрики и ограничения](VALIDATION.md) · [Статический отчёт](book/00_intro.md) · [Инструкция по сопровождению](GITHUB_SETUP.md)
 
 ## Проблема и задача
 
