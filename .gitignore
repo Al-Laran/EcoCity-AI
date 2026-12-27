@@ -1,0 +1,22 @@
+# Private inputs and local notebooks
+private_data/
+EcoCity_AI_history_data.zip
+EcoCity_AI_history_results.csv
+EcoCity_AI_итоговый.ipynb
+EcoCity_AI_history*.ipynb
+*.executed.ipynb
+# Local caches, virtual environments, book output
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.env
+*.env
+.cache/
+.cache_huggingface/
+models/
+book/_build/
+_build/
+.DS_Store
+Thumbs.db

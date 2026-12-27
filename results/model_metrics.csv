@@ -1,0 +1,6 @@
+﻿Модель,Метрика,Значение
+SegFormer,Mean IoU растительности,0.654
+SegFormer,MAE GVI (п.п.),1.836
+Grounding DINO,Precision,0.182
+Grounding DINO,Recall,0.4
+Grounding DINO,F1,0.25

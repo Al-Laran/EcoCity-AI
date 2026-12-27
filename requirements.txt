@@ -1,0 +1,12 @@
+# Версия Transformers из сохранённого запуска; остальные зависимости — совместимые диапазоны/пакеты.
+transformers==4.57.1
+datasets>=3,<5
+timm
+accelerate
+torch
+torchvision
+numpy
+pandas
+Pillow
+matplotlib
+ipython

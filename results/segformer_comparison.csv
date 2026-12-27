@@ -1,0 +1,3 @@
+﻿Метод,Средний IoU,"MAE GVI, п.п."
+HSV (baseline),0.291,4.725
+SegFormer,0.654,1.836

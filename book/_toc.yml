@@ -1,0 +1,9 @@
+format: jb-book
+root: 00_intro
+chapters:
+  - file: 01_data
+  - file: 02_methods
+  - file: 03_results
+  - file: 04_history
+  - file: 05_conclusion
+  - file: references

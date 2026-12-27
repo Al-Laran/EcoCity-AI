@@ -1,0 +1,10 @@
+title: "EcoCity AI — мониторинг городской экосистемы"
+author: "НИЯУ МИФИ · Проектная практика"
+execute:
+  execute_notebooks: "off"
+exclude_patterns: ["_build"]
+html:
+  home_page_in_navbar: true
+sphinx:
+  config:
+    language: ru
